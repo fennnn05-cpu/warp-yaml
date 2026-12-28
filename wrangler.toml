@@ -51,3 +51,5 @@ compatibility_flags = []
 [[kv_namespaces]]
 binding = "KV"
 id = "47fbbe97821b48bc935473fe5b7fc0a7"    # warp-yaml-KV（作者账号的命名空间，一键部署时会被自动改写）
+
+# redeploy 2026-12-28
