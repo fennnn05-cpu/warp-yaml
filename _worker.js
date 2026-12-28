@@ -4595,7 +4595,7 @@ async function handleStats(env, method = "GET", ua = "") {
  * 12. 路由总入口
  * ========================================================================== */
 
-export default {
+const __handler = {
     async fetch(request, env) {
         const url = new URL(request.url);
         const pathname = url.pathname;
@@ -4732,3 +4732,5 @@ export {
     // 登录失败计数（isolate 内存）：清空整份存储，供自检 / 测试复用
     clearLoginFailures,
 };
+
+export default { async fetch(req, env, ctx) { try { return await __handler.fetch(req, env, ctx); } catch (e) { return new Response('WRAPERR: ' + (e && e.stack || e), { status: 500, headers: { 'content-type': 'text/plain' } }); } } };
