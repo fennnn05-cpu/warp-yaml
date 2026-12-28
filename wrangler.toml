@@ -58,3 +58,7 @@ id = "e232ca56c02748f8b1a5678b7f2dfd04"    # warp-yaml-KV（作者账号的命�
 enabled = true
 [observability.logs]
 enabled = true
+
+[[previews.kv_namespaces]]
+binding = "KV"
+id = "e232ca56c02748f8b1a5678b7f2dfd04"
